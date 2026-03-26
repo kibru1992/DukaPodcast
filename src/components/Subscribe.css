@@ -1,0 +1,96 @@
+.subscribe-section {
+  padding: 6rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.subscribe-container {
+  text-align: center;
+  padding: 5rem 2rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(245, 175, 59, 0.05), rgba(98, 86, 125, 0.05));
+  border: 1px solid var(--glass-border);
+}
+
+.subscribe-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--gradient-text);
+  opacity: 0.5;
+}
+
+.subscribe-title {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.subscribe-desc {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+
+.platform-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.platform-btn {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background: var(--bg-color-elevated);
+  border: 1px solid var(--glass-border);
+  border-radius: 100px;
+  color: var(--text-main);
+  transition: all var(--transition-normal);
+}
+
+.platform-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.platform-btn.youtube:hover {
+  border-color: #ff0000;
+  box-shadow: 0 15px 30px rgba(255, 0, 0, 0.2);
+}
+
+.platform-btn.youtube svg {
+  color: #ff0000;
+}
+
+.platform-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.platform-sub {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.platform-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+}
+
+@media (max-width: 768px) {
+  .subscribe-title {
+    font-size: 2.5rem;
+  }
+}
