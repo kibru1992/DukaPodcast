@@ -11,11 +11,11 @@ const Host = () => {
       <div className="host-container glass-panel">
         <div className="host-image-col">
           <div className="image-wrapper">
-            <img src={hostImage} alt="Dr. Abigiya Getu" className="host-img" />
+            <img src={hostImage} alt="Dereje" className="host-img" />
             <div className="glow-accents"></div>
           </div>
         </div>
-        
+
         <div className="host-content-col">
           <div className="badge-small">{t.host.badge}</div>
           <h2 className="host-name">{t.host.namePrefix} <span className="text-gradient">{t.host.nameSuffix}</span></h2>
@@ -25,7 +25,7 @@ const Host = () => {
           <p className="host-bio">
             {t.host.bio2}
           </p>
-          
+
           <div className="host-features">
             <div className="feature-item">
               <div className="feature-icon"><Brain size={24} /></div>

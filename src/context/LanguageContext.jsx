@@ -65,7 +65,7 @@ export const translations = {
     hero: {
       newEpisode: "አዲስ ክፍል ወጥቷል",
       titlePrefix: "አእምሮን መክፈት ከ",
-      titleName: "ዶ/ር አቢጊያ ጌቱ ጋር",
+      titleName: " ከደረጀ ታምሬ ጋር",
       subtitle: "የዱካ ፖድካስትን ይቀላቀሉ፤ ስለ ስነ-ልቦና፣ እንደ ስኪዞፈሪንያ፣ ባይፖላር፣ ኦቲዝም እና ዘመናዊ ደህንነትን የተመለከቱ ጥልቅ ውይይቶችን ያግኙ።",
       listenBtn: "አዲሱን ክፍል ያዳምጡ",
       exploreBtn: "ርዕሶችን ያስሱ",
