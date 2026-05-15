@@ -11,8 +11,8 @@ export const translations = {
       subscribe: "Subscribe",
     },
     hero: {
-      newEpisode: "New Episode Out Now",
-      titlePrefix: "Unlocking the Mind with",
+      newEpisode: "New Episode Out Soon",
+      titlePrefix: "DukaPodcast with",
       titleName: "Dereje Tamire",
       subtitle: "Welcome to the Duka Christian Podcast, where we explore the depths of faith, spirituality, and personal growth through meaningful conversations and insightful teachings. Join us on this transformative journey as we dive into the Word of God, explore theological concepts, and discuss practical ways to apply biblical principles in our daily lives.",
       listenBtn: "Listen to Latest",
@@ -63,8 +63,8 @@ export const translations = {
       subscribe: "ሰብስክራይብ",
     },
     hero: {
-      newEpisode: "አዲስ ክፍል ወጥቷል",
-      titlePrefix: "አእምሮን መክፈት ከ",
+      newEpisode: "አዲስ ክፍል በቅርብ ቀን",
+      titlePrefix: "ዱካ ፖድካስት ከ",
       titleName: " ከደረጀ ታምሬ ጋር",
       subtitle: "የዱካ ፖድካስትን ይቀላቀሉ፤ ስለ ስነ-ልቦና፣ እንደ ስኪዞፈሪንያ፣ ባይፖላር፣ ኦቲዝም እና ዘመናዊ ደህንነትን የተመለከቱ ጥልቅ ውይይቶችን ያግኙ።",
       listenBtn: "አዲሱን ክፍል ያዳምጡ",
