@@ -90,8 +90,37 @@
 }
 
 @media (max-width: 768px) {
-  .footer-links-container {
-    gap: 3rem;
+  .footer-container {
+    padding: 3rem 1.5rem 1.5rem;
+  }
+  .footer-content {
     flex-direction: column;
+    gap: 2.5rem;
+  }
+  .footer-brand {
+    min-width: 100%;
+    text-align: center;
+  }
+  .footer-desc {
+    margin: 0 auto;
+  }
+  .social-links {
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .footer-links-container {
+    gap: 2rem;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-logo {
+    font-size: 1.6rem;
+  }
+  .footer-col h3 {
+    font-size: 1rem;
   }
 }
