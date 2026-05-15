@@ -12,6 +12,12 @@
   width: 100%;
 }
 
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 70px;
+  }
+}
+
 /* Page transitions can be added here if needed via framer-motion or simple css */
 .page-fade-enter {
   opacity: 0;

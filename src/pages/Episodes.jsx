@@ -15,7 +15,7 @@ const Episodes = () => {
       <p style={{ color: 'var(--text-secondary)', fontSize: '1.2rem', marginBottom: '3rem' }}>
         {t.pageEpisodes.subtitle}
       </p>
-      
+
       <EpisodeGrid preview={false} />
     </div>
   );
